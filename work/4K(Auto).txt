@@ -5,13 +5,13 @@
 北京卫视4K,http://110.40.170.5:8890/diai/live_iptv.php?id=23&token=sfjfd78tfk
 北京卫视4K,http://107.150.60.122/live/bjwshd.m3u8
 北京卫视4K,http://sagrad.org:8181/3m1080p/bjws.m3u8
-北京卫视4K,http://120.211.62.180:8000/hls/35/index.m3u8
+北京卫视4K,http://110.72.84.47:808/hls/137/index.m3u8
 北京卫视4K,http://8.138.7.223/tv/btime.php?id=bjws4k
 北京卫视4K,http://101.35.240.114:88/live.php?id=北京卫视
 北京卫视4K,http://106.53.99.30/tv/api.php?id=bjws4k
 北京卫视4K,http://110.72.84.47:808/hls/1005/index.m3u8
-北京卫视4K,http://110.72.84.47:808/hls/137/index.m3u8
 北京卫视4K,http://110.72.84.44:808/hls/137/index.m3u8
+北京卫视4K,http://175.8.214.163:9002/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视4K,http://110.72.84.64:808/hls/1008/index.m3u8
 深圳卫视4K,http://175.8.214.163:9002/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视4K,http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
@@ -20,9 +20,8 @@
 深圳卫视4K,http://107.150.60.122/live/szwshd.m3u8
 深圳卫视4K,http://204.12.221.218:8181/3m1080p/szws.m3u8
 深圳卫视4K,http://204.12.221.218:8181/3m1080p/szwshd.m3u8
-深圳卫视4K,http://110.72.84.44:808/hls/1008/index.m3u8
-深圳卫视4K,http://nn.7x9d.cn/深圳最新.php?id=szws4k
 深圳卫视4K,http://110.72.84.47:808/hls/1008/index.m3u8
+深圳卫视4K,http://nn.7x9d.cn/深圳最新.php?id=szws4k
 深圳卫视4K,http://101.35.240.114:88/live.php?id=深圳卫视4K
 广东卫视4K,https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
 广东卫视4K,http://110.72.84.64:808/hls/11/index.m3u8
@@ -32,7 +31,7 @@
 广东卫视4K,http://198.204.228.26/live/gdwshd.m3u8
 广东卫视4K,http://204.12.221.218:8181/3m1080p/gdws.m3u8
 广东卫视4K,http://192.151.150.154/live/gdwshd.m3u8
-广东卫视4K,http://61.138.99.166:10080/hls/79/index.m3u8
+广东卫视4K,http://110.72.84.44:808/hls/11/index.m3u8
 广东卫视4K,http://101.35.240.114:88/live.php?id=广东卫视4K
 北京纪实8K,http://198.204.228.26/live/btv3.m3u8
 北京纪实8K,http://107.150.60.122/live/btv3.m3u8
