@@ -1,8 +1,10 @@
 周星星,http://live.nctv.top/huya.php?id=11342412
+周星驰,http://footyun.top:35455/huya/11336587
 周星驰,http://173.208.234.146/live/vlzxc.m3u8
 周星驰,http://173.208.212.130:8181/720p/lbzxc.m3u8
-周星驰,http://192.151.150.154/live/lbzxc.m3u8
 周星驰,http://173.208.212.130:8181/1080p/lbzxc.m3u8
+周星驰,http://204.12.221.218:8181/3m1080p/lbzxc.m3u8
+周星驰,http://sagrad.org:8181/3m1080p/lbzxc.m3u8
 周星驰,http://38.75.136.137:98/gslb/dsdqbv/lbzxc.m3u8?auth=test20251009
 周星驰,http://198.204.228.26/live/lbzxc.m3u8
 周星驰,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbzxc
@@ -11,8 +13,6 @@
 周星驰,http://43.136.68.106:35455/huya/21059587
 周星驰,http://1.14.124.206:35455/huya/11342412
 周星驰,http://tv.zimtv.cn/tv/player/api/huya.php?id=11336587
-周星驰,http://sagrad.org:8181/3m1080p/lbzxc.m3u8
-周星驰,http://204.12.221.218:8181/3m1080p/lbzxc.m3u8
 周星驰,http://74.91.26.218:82/live/vlzxc.m3u8
 周星驰,http://huanqiuzhibo.cn/manifest/douyu.php?id=122402
 周星驰,https://live.iill.top/huya/11342412
@@ -38,9 +38,10 @@
 刘德华,https://stream1.freetv.fun/liu-de-hua-2.ctv
 斯坦森,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059588
 星爷,http://1.94.31.214:35455/huya/11342412
+成龙,https://yahu.445569.xyz/live/11342386
 成龙,http://live.nctv.top/huya.php?id=11342386
-成龙,http://74.91.26.218:82/live/vlcl.m3u8
 成龙,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342386
+成龙,http://74.91.26.218:82/live/vlcl.m3u8
 成龙,https://p6-dy.byteimg.com/origin/pgc-image/bebfddceee5c40f495882785675174cf
 王晶,http://live.nctv.top/huya.php?id=11602058
 王晶,http://tv.zimtv.cn/tv/player/api/huya.php?id=11602058
@@ -49,14 +50,12 @@
 黄渤,http://1.94.31.214:35455/huya/11352876
 林正英,http://live.nctv.top/huya.php?id=11342421
 林正英,http://204.12.221.218:8181/3m1080p/lblzy.m3u8
-林正英,http://38.75.136.137:98/gslb/dsdqpub/lblzy.m3u8?auth=testpub
 林正英,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lblzy
 林正英,http://74.91.26.218:82/live/vllzy.m3u8
 林正英,https://stream1.freetv.fun/lin-zheng-ying-4.ctv
 林正英,https://stream1.freetv.fun/lin-zheng-ying-2.ctv
 林正英,https://stream1.freetv.fun/lin-zheng-ying-8.ctv
 强森,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059581
-甄子丹,https://yahu.445569.xyz/live/11352935
 甄子丹,http://tv.zimtv.cn/tv/player/api/huya.php?id=11352935
 甄子丹,https://live.iill.top/huya/11352935
 甄子丹,http://124.248.69.76:26781/huya/11352935
@@ -81,6 +80,7 @@
 电影_李连杰,https://lbds.us.ci/11342390
 电影_李连杰,http://live.nctv.top/huya.php?id=11342390
 电影_梁家辉,https://lbds.us.ci/11342429
+电影_梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 电影_梁家辉,http://live.nctv.top/huya.php?id=11342429
 电影_梁家辉,https://live.iill.top/huya/11342429
 电影_梁家辉,http://124.248.69.76:26781/huya/11342429
