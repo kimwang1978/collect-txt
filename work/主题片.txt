@@ -2,6 +2,10 @@
 灾难片,https://live.iill.top/huya/11602075
 灾难片,http://124.248.69.76:26781/huya/11602075
 灾难片,https://live.metshop.top/huya/11602075
+国外科幻,https://lunbo.ottiptv.cc/yy/1382736800
+超炫科幻大片,https://lunbo.ottiptv.cc/yy/1382736840
+高分科幻动作片,https://lunbo.ottiptv.cc/yy/1382749948
+科幻电影,https://lunbo.ottiptv.cc/yy/1354930209
 电影_怪兽,https://lbds.us.ci/21059577
 电影_怪兽,http://live.nctv.top/huya.php?id=21059577
 电影_怪兽,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059577
@@ -57,8 +61,8 @@
 电影_武侠,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342427
 电影_黑帮片,https://lbds.us.ci/11336719
 电影_黑帮片,http://live.nctv.top/huya.php?id=11336719
-电影_黑帮片,http://tv.zimtv.cn/tv/player/api/huya.php?id=11336719
 电影_丧尸片,https://lbds.us.ci/21059578
+电影_丧尸片,http://live.metshop.top/huya/21059578?cdn=alicdn
 电影_丧尸片,http://live.nctv.top/huya.php?id=21059578
 电影_丧尸片,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059578
 电影_丧尸片,https://live.iill.top/huya/21059578
@@ -74,6 +78,7 @@
 电影_战争片,https://live.iill.top/huya/21059574
 电影_战争片,http://124.248.69.76:26781/huya/21059574
 电影_搞笑喜剧,https://lbds.us.ci/11342423
+电影_搞笑喜剧,http://live.metshop.top/huya/11342423?cdn=alicdn
 电影_搞笑喜剧,http://live.nctv.top/huya.php?id=11342423
 电影_搞笑恐怖,https://lbds.us.ci/11601960
 电影_搞笑恐怖,http://live.nctv.top/huya.php?id=11601960
@@ -97,6 +102,8 @@
 电影_谍战片,http://live.nctv.top/huya.php?id=21059587
 电影_谍战片,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059587
 电影_贺岁,https://lbds.us.ci/11601971
+电影_贺岁,http://live.metshop.top/huya/11601971?cdn=alicdn
+电影_贺岁,https://live.metshop.top/huya/11601986
 电影_贺岁,http://live.nctv.top/huya.php?id=11601971
 电影_贺岁,http://tv.zimtv.cn/tv/player/api/huya.php?id=11601971
 电影_贺岁,https://live.iill.top/huya/11601971
