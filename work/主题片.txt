@@ -97,7 +97,6 @@
 电影_谍战片,http://live.nctv.top/huya.php?id=21059587
 电影_谍战片,http://tv.zimtv.cn/tv/player/api/huya.php?id=21059587
 电影_贺岁,https://lbds.us.ci/11601971
-电影_贺岁,http://live.metshop.top/huya/11601971?cdn=alicdn
 电影_贺岁,https://live.metshop.top/huya/11601986
 电影_贺岁,http://live.nctv.top/huya.php?id=11601971
 电影_贺岁,http://tv.zimtv.cn/tv/player/api/huya.php?id=11601971
