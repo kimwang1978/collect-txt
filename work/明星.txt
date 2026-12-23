@@ -9,11 +9,11 @@
 周星驰,http://124.248.69.76:26781/huya/11342412
 李连杰,https://live.iill.top/huya/11342390
 李连杰,http://124.248.69.76:26781/huya/11342390
-洪金宝,https://yg.ygbox.de5.net/huya.php?id=11279251
 洪金宝,http://124.248.69.76:26781/huya/11279251
 洪金宝,https://stream1.freetv.fun/hong-jin-bao-4.ctv
 洪金宝,https://stream1.freetv.fun/hong-jin-bao-5.ctv
 洪金宝,https://stream1.freetv.fun/hong-jin-bao-2.ctv
+梁家辉,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342429
 许冠英,http://tv.zimtv.cn/tv/player/api/huya.php?id=11601972
 刘德华,https://vd2.bdstatic.com/mda-pjkfx92jybywmm4j/720p/h264/1697888378863819752/mda-pjkfx92jybywmm4j.mp4
 刘德华,http://live.nctv.top/huya.php?id=11342424
@@ -46,6 +46,7 @@
 电影_成龙,http://107.150.60.122/live/lbcl.m3u8
 电影_成龙,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342386
 电影_洪金宝,https://lbds.us.ci/11279251
+电影_洪金宝,https://lunbo.ottiptv.cc/yy/1354924839
 电影_洪金宝,http://live.nctv.top/huya.php?id=11279251
 电影_洪金宝,http://cdn.jdshipin.com:8880/huya.php?id=11279251
 电影_星爷,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342412
@@ -64,8 +65,8 @@
 电影_梁家辉,https://lbds.us.ci/11342429
 电影_梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 电影_梁家辉,http://live.nctv.top/huya.php?id=11342429
-电影_梁家辉,http://tv.zimtv.cn/tv/player/api/huya.php?id=11342429
 电影_梁家辉,https://live.iill.top/huya/11342429
 电影_梁家辉,http://124.248.69.76:26781/huya/11342429
 电影_梁家辉,http://cdn.jdshipin.com:8880/huya.php?id=11342429
 电影_刘德华,https://lbds.us.ci/11342424
+电影_刘德华,http://live.metshop.top/huya/11342424?cdn=alicdn
