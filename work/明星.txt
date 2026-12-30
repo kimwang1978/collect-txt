@@ -2,14 +2,12 @@
 周星星,http://live.nctv.top/huya.php?id=11342412
 周星驰,http://1.14.124.206:35455/huya/11342412
 周星驰,http://173.208.212.130:8181/720p/lbzxc.m3u8
-周星驰,http://198.204.228.26/live/lbzxc.m3u8
 周星驰,http://huanqiuzhibo.cn/manifest/douyu.php?id=122402
 周星驰,https://live.iill.top/huya/11342412
 周星驰,http://124.248.69.76:26781/huya/11342412
 李连杰,http://footyun.top:35455/huya/11342390
 李连杰,https://live.iill.top/huya/11342390
 李连杰,http://124.248.69.76:26781/huya/11342390
-洪金宝,https://yg.ygbox.de5.net/huya.php?id=11279251
 洪金宝,http://124.248.69.76:26781/huya/11279251
 洪金宝,https://stream1.freetv.fun/hong-jin-bao-4.ctv
 洪金宝,https://stream1.freetv.fun/hong-jin-bao-5.ctv
@@ -35,7 +33,6 @@
 林正英,https://stream1.freetv.fun/lin-zheng-ying-8.ctv
 甄子丹,https://live.iill.top/huya/11352935
 甄子丹,http://124.248.69.76:26781/huya/11352935
-电影_英叔,http://1.14.124.206:35455/huya/11342421
 电影_黄渤,https://lbds.us.ci/11352876
 电影_黄渤,http://live.nctv.top/huya.php?id=11352876
 电影_周星星,https://lbds.us.ci/11336587
