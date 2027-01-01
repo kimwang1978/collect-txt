@@ -435,3 +435,7 @@ CCTV 中國央視,https://www.goodiptv.club/youtube/bEZYrBMYNNg
 高分科幻动作片,https://www.goodiptv.club/yy/1382749948
 外国科幻大片,https://www.goodiptv.club/yy/1382747628
 国内科幻片,https://www.goodiptv.club/yy/1382745110
+CCTV-13 新闻,https://event.pull.hebtv.com/jishi/cp1.m3u8
+CCTV-14 少儿,https://event.pull.hebtv.com/jishi/cp2.m3u8
+河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
+Hebei TV (2160p),https://event.pull.hebtv.com/live/live101.m3u8
